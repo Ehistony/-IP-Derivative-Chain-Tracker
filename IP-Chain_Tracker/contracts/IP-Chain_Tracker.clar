@@ -72,7 +72,6 @@
     platform-percentage: uint, ;; basis points for platform
     auto-distribute: bool
   })
-
 ;; Payment tracking
 (define-map payment-history
   { work-id: uint, payment-id: uint }
