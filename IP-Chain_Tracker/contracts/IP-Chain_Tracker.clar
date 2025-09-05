@@ -145,7 +145,6 @@
         total-earned: (+ (get total-earned current-stats) earned),
         derivatives-inspired: (if derivative-created (+ (get derivatives-inspired current-stats) u1) (get derivatives-inspired current-stats))
       })))
-
 ;; Distribute payment to a single creator - Fixed return type
 (define-private (distribute-to-creator (creator principal) (amount uint) (payer principal))
   (if (> amount u0)
