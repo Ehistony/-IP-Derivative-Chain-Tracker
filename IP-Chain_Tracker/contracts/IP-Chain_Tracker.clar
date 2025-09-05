@@ -118,7 +118,6 @@
   (let ((parent-chain (default-to { parent-ids: (list), chain-depth: u0, total-attribution: u0 }
                         (map-get? chain-ancestry { work-id: parent-id }))))
     (is-some (index-of (get parent-ids parent-chain) child-id))))
-
 ;; Calculate chain depth
 (define-private (calculate-chain-depth (parent-id uint))
   (let ((parent-chain (map-get? chain-ancestry { work-id: parent-id })))
