@@ -465,7 +465,6 @@
       chain-depth: (get chain-depth chain-data)
     })
     (ok true)))
-
 ;; Iteratively distribute to chain without recursion
 (define-private (distribute-chain-iterative (parent-ids (list 20 uint)) (total-amount uint) (child-id uint) (payer principal))
   (let ((chain-length (len parent-ids)))
