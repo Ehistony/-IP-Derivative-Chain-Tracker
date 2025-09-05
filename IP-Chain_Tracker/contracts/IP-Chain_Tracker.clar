@@ -340,7 +340,6 @@
       title: title 
     })
     (ok work-id)))
-
 ;; Helper function to process a single parent payment - FIXED
 (define-private (process-parent-payment (parent-id uint) (child-id uint) (total-amount uint) (payer principal))
   (match (map-get? ip-works { work-id: parent-id })
