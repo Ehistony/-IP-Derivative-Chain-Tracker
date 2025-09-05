@@ -421,7 +421,6 @@
       platform-fee: platform-fee-amount
     })
     (ok true)))
-
 ;; Advanced payment distribution to entire chain (separate function)
 (define-public (pay-for-usage-full-chain (work-id uint) (payment-amount uint))
   (let ((work-data (unwrap! (map-get? ip-works { work-id: work-id }) err-work-not-found))
