@@ -63,7 +63,6 @@
     chain-depth: uint,
     total-attribution: uint ;; sum of all attribution percentages in chain
   })
-
 ;; Revenue sharing configuration for each work
 (define-map revenue-config
   { work-id: uint }
