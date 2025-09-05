@@ -476,7 +476,6 @@
         ;; In a full implementation, you'd iterate through all parents
         (ok true))
       (ok true))))
-
 ;; Update revenue sharing configuration
 (define-public (update-revenue-config (work-id uint) (creator-percentage uint) 
                                      (derivative-percentage uint) (auto-distribute bool))
