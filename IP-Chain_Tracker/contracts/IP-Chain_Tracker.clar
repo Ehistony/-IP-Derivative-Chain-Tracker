@@ -182,7 +182,6 @@
     platform-fee: platform-fee,
     max-chain-depth: max-chain-depth
   }))
-
 ;; Check if work is in ancestry chain
 (define-read-only (is-in-ancestry (work-id uint) (ancestor-id uint))
   (match (map-get? chain-ancestry { work-id: work-id })
